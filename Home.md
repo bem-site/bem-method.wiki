@@ -1,1 +1,1 @@
-[Документ одной страницей](http://bem.github.com/bem-method/bin/all.ru.html)
+[Документ одной страницей](http://bem.github.com/bem-method/html/all.ru.html)
